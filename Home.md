@@ -39,13 +39,11 @@ Here are some of my own <i>personal</i> rules:
 
 		module.exports = MySliderTemplate;
 
-4. Render your slider like so:
-      <Slider content=myContent>
-         <MySliderTemplate />
-      </Slider>
+4. Render your slider like so:<br>
+`<Slider content=myContent><MySliderTemplate /></Slider>`
 
 Where "myContent" is an array of objects containing your information. For example:
-            
+      
     var myContent = [
 		{
 			"title": "First Title",
@@ -65,8 +63,8 @@ Where "myContent" is an array of objects containing your information. For exampl
 		}
     ]
 
-5. Copy the contents of `example/react-content-slider-style.css` to your CSS file and change the CSS as needed to fit your webpage. 
+5.Copy the contents of `example/react-content-slider-style.css` to your CSS file and change the CSS as needed to fit your webpage. 
 
-6. See the example [here](tylerscottnielsen.com/slider-example).
+6.See the example [here](tylerscottnielsen.com/slider-example).
 
 
