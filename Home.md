@@ -9,10 +9,9 @@ Valid question - for a few reasons:
 
 <b>Ok, so where SHOULD sliders be utilized?</b>
 Here are some of my own <i>personal</i> rules:
-
-
-#Description
-Coming soon!
+1. <b>Content should be homogeneous</b>. Essentially, if each component of the slider could display a completely different type of information it probably shouldn't be in a slider, because someone could completely miss that different content (for example, one slide is information about an upcoming event, and the next is about an upcoming promotion. Instead, all the content should convey a similar type of information.
+2. <b>You should give the option to show all content in one view.</b> Sliders can be a nice way to provide a sampling of some information (especially if space is limited), but you should <i>also</i> offer a way for the user see everything in the open. When you're in the supermarket and you get a tiny sample of soup, once you decided to buy it you wouldn't expect to be given 30 shot-glass sized portions of it.
+3. <b>Content should not auto-advance</b> - Has that been made clear yet?
 
 #Implementation
 1. Download the src folder from GitHub (no npm package yet).
@@ -39,3 +38,31 @@ Coming soon!
 		});
 
 		module.exports = SimpleTemplate;
+
+4. Render your slider like so:
+      <Slider content=myContent>
+         <MySliderTemplate />
+      </Slider>
+
+Where "myContent" is an array of objects containing your information. For example:
+      var myContent = [
+		{
+			"title": "First Title",
+			"body": "Lorem Ipsum something or other content"
+		},
+		{
+			"title": "Second Title",
+			"body": "Four score and seven years ago"
+		},
+		{
+			"title": "Third Title",
+			"body": "Third times a charm."
+		},
+		{
+			"title": "Fourth Title",
+			"body": "Fourth times a charm as well."
+		}
+     ]
+
+5. Copy the contents of ''example/react-content-slider-style.css to your CSS file and change the CSS as needed to fit your webpage. 
+
