@@ -20,9 +20,9 @@ Here are some of my own <i>personal</i> rules:
 
 		var React = require('react');
 
-		var SimpleTemplate = React.createClass({
+		var MySliderTemplate = React.createClass({
 			propTypes: {  //Since these props are introduced via createElement, making them required produces an error.
-				content: React.PropTypes.object,
+				content: React.PropTypes.array,
 			},
 
 			render: function () {
@@ -37,7 +37,7 @@ Here are some of my own <i>personal</i> rules:
 			}
 		});
 
-		module.exports = SimpleTemplate;
+		module.exports = MySliderTemplate;
 
 4. Render your slider like so:
       <Slider content=myContent>
@@ -45,7 +45,8 @@ Here are some of my own <i>personal</i> rules:
       </Slider>
 
 Where "myContent" is an array of objects containing your information. For example:
-      var myContent = [
+            
+    var myContent = [
 		{
 			"title": "First Title",
 			"body": "Lorem Ipsum something or other content"
@@ -62,7 +63,10 @@ Where "myContent" is an array of objects containing your information. For exampl
 			"title": "Fourth Title",
 			"body": "Fourth times a charm as well."
 		}
-     ]
+    ]
 
-5. Copy the contents of ''example/react-content-slider-style.css to your CSS file and change the CSS as needed to fit your webpage. 
+5. Copy the contents of `example/react-content-slider-style.css` to your CSS file and change the CSS as needed to fit your webpage. 
+
+6. See the example [here](tylerscottnielsen.com/slider-example).
+
 
