@@ -2,13 +2,15 @@
 <b>Sliders, in most cases, should NOT be used for critical and diverse content.</b> There is much evidence to suggest that users react negatively to sliders and the content frequently gets ignored - particularly when they auto-advance (which is why this component class has NO auto-advancing feature built in) Ref: https://www.nngroup.com/articles/auto-forwarding.
 
 <b>So why did you make react component to make content sliders?</b><br/>
-Valid question - for a few reasons:
+Valid question - for a few reasons<br>
+
 1. I wanted a simple element to allow me to play with ReactJS, which I was newish to when I created this.
 2. Despite the statements above, sliders are SUPER prevalent across the web, and I've created them on different occasions - so if I'm going to make them, I want an easy solution.
 3. There are still instances where sliders can be a good choice (as long as you don't auto advance them!)
 
-<b>Ok, so where SHOULD sliders be utilized?</b>
-Here are some of my own <i>personal</i> rules:
+<b>Ok, so how SHOULD sliders be utilized?</b>
+Here are some of my own <i>personal</i> rules:<br>
+
 1. <b>Content should be homogeneous</b>. Essentially, if each component of the slider could display a completely different type of information it probably shouldn't be in a slider, because someone could completely miss that different content (for example, one slide is information about an upcoming event, and the next is about an upcoming promotion. Instead, all the content should convey a similar type of information.
 2. <b>You should give the option to show all content in one view.</b> Sliders can be a nice way to provide a sampling of some information (especially if space is limited), but you should <i>also</i> offer a way for the user see everything in the open. When you're in the supermarket and you get a tiny sample of soup, once you decided to buy it you wouldn't expect to be given 30 shot-glass sized portions of it.
 3. <b>Content should not auto-advance</b> - Has that been made clear yet?
@@ -41,8 +43,7 @@ Here are some of my own <i>personal</i> rules:
 
 4. Render your slider like so:<br>
 `<Slider content=myContent><MySliderTemplate /></Slider>`
-
-Where "myContent" is an array of objects containing your information. For example:
+<br><bR>Where "myContent" is an array of objects containing your information. For example:
       
     var myContent = [
 		{
@@ -63,8 +64,8 @@ Where "myContent" is an array of objects containing your information. For exampl
 		}
     ]
 
-5.Copy the contents of `example/react-content-slider-style.css` to your CSS file and change the CSS as needed to fit your webpage. 
-
-6.See the example [here](tylerscottnielsen.com/slider-example).
+5. Copy the contents of `example/react-content-slider-style.css` to your CSS file and change the CSS as needed to fit your webpage. 
+<br><br>
+See the example [here](tylerscottnielsen.com/slider-example).
 
 
