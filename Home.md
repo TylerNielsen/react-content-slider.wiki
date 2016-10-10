@@ -20,12 +20,10 @@ Coming soon!
 3. Create a component class that renders a single "slide". This data will come from an object prop passed in called "content". Example here:
 
 		var React = require('react');
-		var ReactCSSTransitionReplace = require('react-css-transition-replace');
 
 		var SimpleTemplate = React.createClass({
 			propTypes: {  //Since these props are introduced via createElement, making them required produces an error.
 				content: React.PropTypes.object,
-				currentItem: React.PropTypes.number
 			},
 
 			render: function () {
@@ -33,19 +31,11 @@ Coming soon!
 				var body = this.props.content.body;
 
 				return (
-					<ReactCSSTransitionReplace
-				        transitionName="fade-wait"
-		                        transitionEnterTimeout={1000}
-				        transitionLeaveTimeout={1000}>
-						<div key={this.props.currentItem}>
-							<span className="mySlider-title">{title}</span>
-							<br />
-							<span>{body}</span>
-						</div>
-					</ReactCSSTransitionReplace>
+					<span className="mySlider-title">{title}</span>
+					<br />
+					<span>{body}</span>
 				);
 			}
 		});
 
 		module.exports = SimpleTemplate;
-
