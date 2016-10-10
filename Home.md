@@ -67,6 +67,6 @@ Where "myContent" is an array of objects containing your information. For exampl
 
 5. Copy the contents of `example/react-content-slider-style.css` to your CSS file and change the CSS as needed to fit your webpage. 
 <br><br>
-See the example [here](tylerscottnielsen.com/slider-example).
+See the example [here](http://tylerscottnielsen.com/slider-example).
 
 
