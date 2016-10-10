@@ -43,26 +43,27 @@ Here are some of my own <i>personal</i> rules:<br>
 
 4. Render your slider like so:<br>
 `<Slider content=myContent><MySliderTemplate /></Slider>`
-<br><bR>Where "myContent" is an array of objects containing your information. For example:
-      
-    var myContent = [
-		{
-			"title": "First Title",
-			"body": "Lorem Ipsum something or other content"
-		},
-		{
-			"title": "Second Title",
-			"body": "Four score and seven years ago"
-		},
-		{
-			"title": "Third Title",
-			"body": "Third times a charm."
-		},
-		{
-			"title": "Fourth Title",
-			"body": "Fourth times a charm as well."
-		}
-    ]
+<br><br>
+Where "myContent" is an array of objects containing your information. For example:<br /><br />
+
+				var content = [
+						{
+							"title": "First Title",
+							"body": "Lorem Ipsum something or other content"
+						},
+						{
+							"title": "Second Title",
+							"body": "Four score and seven years ago"
+						},
+						{
+							"title": "Third Title",
+							"body": "Third times a charm."
+						},
+						{
+							"title": "Fourth Title",
+							"body": "Fourth times a charm as well."
+						}
+				]
 
 5. Copy the contents of `example/react-content-slider-style.css` to your CSS file and change the CSS as needed to fit your webpage. 
 <br><br>
